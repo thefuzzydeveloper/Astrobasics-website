@@ -1,0 +1,9 @@
+# Standard build & release ignores
+[Rr]elease/
+*.apk
+[Oo]bj/
+[Bb]in/
+*.lock
+__pycache__/
+*.pyc
+_delete_me/
